@@ -5,9 +5,9 @@ LAN (Local Area Network) - Home WiFi.
 WAN (Wide Area Network) - Internet.   
 
 ## Ports & Protocols
-Ports - Logical endpoints for communication. 
-Protocols - Rules governing data transmission. 
-These facilitate communication between devices. 
+Ports - Logical endpoints for communication.   
+Protocols - Rules governing data transmission.   
+These facilitate communication between devices.   
 
 TCP (Transition Control Protocol). 
 - Connection orientated.
@@ -17,7 +17,7 @@ TCP (Transition Control Protocol).
 - Error checking and flow control.
 - Any bidirectional communication.
 
-UDP (User Data Protocol) 
+UDP (User Data Protocol).   
 - Simple protocol to send and receive data.
 - No prior communication needed.
 - Connectionless.
