@@ -6,7 +6,8 @@ WAN (Wide Area Network) - Internet.
 
 ## Ports & Protocols
 Ports - Logical endpoints for communication.   
-Protocols - Rules governing data transmission.   
+Protocols - Rules governing data transmission. 
+
 These facilitate communication between devices.   
 
 TCP (Transition Control Protocol). 
