@@ -20,4 +20,13 @@ TCP (Transition Control Protocol).
 - Reliable data transfer.
 - Ensures data is delivered in order.
 - Error checking and flow control.
-- Any bidirectional communication. 
+- Any bidirectional communication.
+
+UDP (User Data Protocol) 
+- Simple protocol to send and receive data.
+- No prior communication needed.
+- Connectionless.
+- Fast but less reliable.
+- Suitable for real time applications e.g streaming, gaming etc.
+- DNS. 
+- VPN. 
