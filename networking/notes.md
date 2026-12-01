@@ -25,4 +25,8 @@ UDP (User Data Protocol).
 - Fast but less reliable.
 - Suitable for real time applications e.g streaming, gaming etc.
 - DNS. 
-- VPN. 
+- VPN.
+
+## OSI Model (Open System Interconnection). 
+
+
