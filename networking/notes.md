@@ -34,11 +34,11 @@ UDP (User Data Protocol).
 
 ## 7 Layers of the OSI Model 
 1. Application - End user layer, HTTP, FTP, IRC, SSH, DNS.
-2. Presentation - Syntax user layer SSL, SSH, IMAP, FTP, MPEG, JPEG
-3. Session - Sync and send to port, API's, sockets, winsock.
-4. Transport - End to end connections, TCP, UDP.
-5. Network - Packets, IP, ICMP, IPsec, IGMP.
-6. Data Links - Frames, Ethernet, PPP, switch, bridge.
-7. Physical - Physical structure, Coax, Fibre, Wireless, Hubs, Repeaters.
+3. Presentation - Syntax user layer SSL, SSH, IMAP, FTP, MPEG, JPEG
+4. Session - Sync and send to port, API's, sockets, winsock.
+5. Transport - End to end connections, TCP, UDP.
+6. Network - Packets, IP, ICMP, IPsec, IGMP.
+7. Data Links - Frames, Ethernet, PPP, switch, bridge.
+8. Physical - Physical structure, Coax, Fibre, Wireless, Hubs, Repeaters.
 
  
