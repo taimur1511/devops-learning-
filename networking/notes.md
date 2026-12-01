@@ -32,3 +32,13 @@ UDP (User Data Protocol).
 - Simplified network equipment management: Upgrading network equipment is difficult without a standard model. 
 - Decouples innovations: Innovations can happen in each layer independently, without affecting the entire system. 
 
+## 7 Layers of the OSI Model 
+1. Application - End user layer, HTTP, FTP, IRC, SSH, DNS.
+2. Presentation - Syntax user layer SSL, SSH, IMAP, FTP, MPEG, JPEG
+3. Session - Sync and send to port, API's, sockets, winsock.
+4. Transport - End to end connections, TCP, UDP.
+5. Network - Packets, IP, ICMP, IPsec, IGMP.
+6. Data Links - Frames, Ethernet, PPP, switch, bridge.
+7. Physical - Physical structure, Coax, Fibre, Wireless, Hubs, Repeaters.
+
+ 
