@@ -28,5 +28,7 @@ UDP (User Data Protocol).
 - VPN.
 
 ## OSI Model (Open System Interconnection). 
-
+- Application independence: Applications can work independently of the network. Simplified network management. 
+- Simplified network equipment management: Upgrading network equipment is difficult without a standard model. 
+- Decouples innovations: Innovations can happen in each layer independently, without affecting the entire system. 
 
