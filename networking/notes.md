@@ -51,4 +51,9 @@ UDP (User Data Protocol).
 The Domain Name System (DNS) translates human readable domain names (like example.com) into machine readable IP addresses (like 192.0.2.44) that computers use to find each other on the internet.  
 
 DNS Components
-- Name Servers: 
+- Name Servers - Load DNS settings and config. Can be authoritative or recursive.
+- Zone Servers - Store information about the domain.
+- Records - Entries in  zone file with specific information. Record name, TTL, class, type and data. 
+
+
+ 
