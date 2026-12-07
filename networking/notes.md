@@ -45,4 +45,7 @@ UDP (User Data Protocol).
  1. Application layer. 
  2. Trabsport Layer.
  3. Internet Layer.
- 4. Network Access Layer. 
+ 4. Network Access Layer.
+
+## DNS 
+The Domain Name System (DNS) translates human readable domain names (like example.com) into machine readable IP addresses (like 192.0.2.44) that computers use to find each other on the internet.
