@@ -55,5 +55,9 @@ DNS Components
 - Zone Servers - Store information about the domain.
 - Records - Entries in  zone file with specific information. Record name, TTL, class, type and data. 
 
+## Routing 
+
+Routing is the process of determining paths for data to travel across networks. It ensures data reaches it's destination efficiently. 
+
 
  
