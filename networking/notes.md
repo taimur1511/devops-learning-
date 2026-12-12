@@ -68,6 +68,7 @@ Dynamic Routing - Routes are automatically updated. Uses routing protocols to fi
 Routing protools automate route determination and enhance network efficiency. They are algorithms that determine the best path.  
 
 OSPF - Open Shortest Path First. This protocol finds the shortest path for data to travel. It routes traffic inside a single network or organization.    
+
 BGP - Border Gateway Protocol. BGP routes traffic between different networks and across the internet.
 
 
