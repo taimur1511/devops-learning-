@@ -63,5 +63,13 @@ Static Routing - Routes are manually configured. Fixed paths are set by network 
 
 Dynamic Routing - Routes are automatically updated. Uses routing protocols to find the best path. Scalable and adaptable. 
 
+## Routing Protocols
+
+Routing protools automate route determination and enhance network efficiency. They are algorithms that determine the best path.  
+
+OSPF - Open Shortest Path First. This protocol finds the shortest path for data to travel. It routes traffic inside a single network or organization.    
+BGP - Border Gateway Protocol. BGP routes traffic between different networks and across the internet.
+
+
 
  
