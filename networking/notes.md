@@ -57,7 +57,11 @@ DNS Components
 
 ## Routing 
 
-Routing is the process of determining paths for data to travel across networks. It ensures data reaches it's destination efficiently. 
+Routing is the process of determining paths for data to travel across networks. It ensures data reaches it's destination efficiently.  
+
+Static Routing - Routes are manually configured. Fixed paths are set by network admins. Simple but not scalable.  
+
+Dynamic Routing - Routes are automatically updated. Uses routing protocols to find the best path. Scalable and adaptable. 
 
 
  
