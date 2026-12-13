@@ -77,7 +77,7 @@ Subnetting is dividing one large network into smaller sub networks. This improve
 
 ## CIDR - Classless Inter-domain Routing
 
-Format: IP_address/prefix_length. 
+Format: IP_address/prefix_length.   
 Example: 192.168.1.0/24 
 
 
