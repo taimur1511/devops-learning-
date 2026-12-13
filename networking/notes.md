@@ -71,6 +71,17 @@ OSPF - Open Shortest Path First. This protocol finds the shortest path for data 
 
 BGP - Border Gateway Protocol. BGP routes traffic between different networks and across the internet.
 
+## Subnetting 
+
+Subnetting is dividing one large network into smaller sub networks. This improves efficiency and work management.  
+
+## CIDR - Classless Inter-domain Routing
+
+Format: IP_address/prefix_length. 
+Example: 192.168.1.0/24 
+
+
+
 
 
  
