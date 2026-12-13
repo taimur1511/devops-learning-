@@ -87,6 +87,10 @@ NAT Process.
 2. User translates private IP address to a public one.
 3. Facilitates communication with external networks.
 
+Types of NAT.  
+Static NAT - Maps a single private IP address to a single public IP address.  
+Dynamic NAT - Maps a private IP address to multiple public IP addresses. 
+PAT (Port Address Translation) - Allows multiple devices to be mapped to a single public IP address with different port numbers. 
 
 
 
