@@ -80,6 +80,15 @@ Subnetting is dividing one large network into smaller sub networks. This improve
 Format: IP_address/prefix_length.   
 Example: 192.168.1.0/24 
 
+## NAT - Network Address Translation 
+
+NAT Process.  
+1. Internal device uses a private IP address
+2. User translates private IP address to a public one.
+3. Facilitates communication with external networks.
+
+
+
 
 
 
