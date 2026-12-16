@@ -16,6 +16,7 @@ It has its own:
 VMs use something called a hypervisor, which allows multiple virtual machines to run on one physical machine.
 
 Containers are a more efficient and light weight way to isolate applications. They share the host operating system but instead of using a hypervisor they run on the Docker engine.    
+
 They: 
 - Share the host operating system's kernel
 - Have their own isolated environment
